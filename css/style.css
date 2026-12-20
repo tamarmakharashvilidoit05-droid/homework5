@@ -1,0 +1,37 @@
+header {
+  width: 1920px;
+  height: 88px;
+  background-color: rgba(255, 255, 255, 1);
+  position: sticky;
+  top: 0;
+}
+header img {
+  padding: 22px 0px 0px 64px;
+  display: inline-block;
+}
+header nav {
+  width: 593.5px;
+  height: 44px;
+  display: inline-block;
+  margin-left: 950px;
+  padding-top: 15px;
+}
+header nav ul li {
+  list-style-type: none;
+  display: inline-block;
+  margin-left: 40px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: rgba(5, 7, 60, 1);
+  font-size: 15px;
+  font-weight: 400;
+}
+.test-style {
+  background-color: rgba(235, 102, 43, 1);
+  width: 70px;
+  height: 25px;
+  border-radius: 10px;
+  text-align: center;
+  padding-top: 12px;
+}
